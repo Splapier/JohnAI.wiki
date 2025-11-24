@@ -21,7 +21,6 @@ TW_BOT_NAME=YourBotAccountName
 TW_BOT_ID=HandledAutomatically
 TW_CLIENT_ID=YourClientID
 TW_CLIENT_SECRET=YourClientSecret
-TW_MAX_MESSAGES=10
 
 #For Kick
 KI_FETCH=False
