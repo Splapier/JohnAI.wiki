@@ -58,3 +58,17 @@ python -m exllamav2.conversion.convert_exl2 -i LLM_Wizard/qwen2.5-vl-finetune-me
 
 text_gen_test.py currently works as the inference script. #May have been deprecated. Make your own.
 </details>
+
+
+# Huggingface Cache Cleaning
+1. Install
+```
+uv pip install huggingface_hub["cli"]
+```
+
+2. Run
+```
+huggingface-cli delete-cache
+```
+
+3. Select model(s) to delete from cache.
