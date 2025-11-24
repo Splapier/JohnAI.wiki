@@ -1,4 +1,3 @@
-
 # Livechat Setup (Optional)
 :information_source: This is purely optional, only necessary if you want the AI to interact with livechat on YouTube/Twitch/Kick.
 
